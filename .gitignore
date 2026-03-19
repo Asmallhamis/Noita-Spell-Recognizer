@@ -8,10 +8,6 @@ __pycache__/
 .venv/
 venv/
 
-# Model files
-models/
-*.pth
-
 # Data and generated assets
 data/raw_icons/
 
