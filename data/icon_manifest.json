@@ -1,0 +1,1277 @@
+{
+  "Hexa_shot.png": {
+    "spell_name_en": "Hexa shot"
+  },
+  "I_shot.png": {
+    "spell_name_en": "I shot"
+  },
+  "Intense_concentrated_light_icon.png": {
+    "spell_name_en": "Intense concentrated light icon"
+  },
+  "Penta_shot.png": {
+    "spell_name_en": "Penta shot"
+  },
+  "Quad_shot.png": {
+    "spell_name_en": "Quad shot"
+  },
+  "Spell_Req_Endpoint.png": {
+    "spell_name_en": "Req Endpoint"
+  },
+  "Spell_Req_Enemies.png": {
+    "spell_name_en": "Req Enemies"
+  },
+  "Spell_Req_Everyother.png": {
+    "spell_name_en": "Req Everyother"
+  },
+  "Spell_Req_If.png": {
+    "spell_name_en": "Req If"
+  },
+  "Spell_Req_Lowhealth.png": {
+    "spell_name_en": "Req Lowhealth"
+  },
+  "Spell_Req_Otherwise.png": {
+    "spell_name_en": "Req Otherwise"
+  },
+  "Spell_Req_Projectile.png": {
+    "spell_name_en": "Req Projectile"
+  },
+  "Spell_Swapper_projectile.png": {
+    "spell_name_en": "Swapper projectile"
+  },
+  "Spell_Teleport_cast.png": {
+    "spell_name_en": "Teleport cast"
+  },
+  "Spell_accelerating_shot.png": {
+    "spell_name_en": "accelerating shot"
+  },
+  "Spell_acid_trail.png": {
+    "spell_name_en": "acid trail"
+  },
+  "Spell_acidshot.png": {
+    "spell_name_en": "acidshot"
+  },
+  "Spell_air_bullet.png": {
+    "spell_name_en": "air bullet"
+  },
+  "Spell_alcohol_blast.png": {
+    "spell_name_en": "alcohol blast"
+  },
+  "Spell_all_acid.png": {
+    "spell_name_en": "all acid"
+  },
+  "Spell_all_blackholes.png": {
+    "spell_name_en": "all blackholes"
+  },
+  "Spell_all_deathcrosses.png": {
+    "spell_name_en": "all deathcrosses"
+  },
+  "Spell_all_discs.png": {
+    "spell_name_en": "all discs"
+  },
+  "Spell_all_nukes.png": {
+    "spell_name_en": "all nukes"
+  },
+  "Spell_all_rockets.png": {
+    "spell_name_en": "all rockets"
+  },
+  "Spell_all_spells.png": {
+    "spell_name_en": "all spells"
+  },
+  "Spell_alpha.png": {
+    "spell_name_en": "alpha"
+  },
+  "Spell_anti_homing.png": {
+    "spell_name_en": "anti homing"
+  },
+  "Spell_antiheal.png": {
+    "spell_name_en": "antiheal"
+  },
+  "Spell_arc_electric.png": {
+    "spell_name_en": "arc electric"
+  },
+  "Spell_arc_fire.png": {
+    "spell_name_en": "arc fire"
+  },
+  "Spell_arc_gunpowder.png": {
+    "spell_name_en": "arc gunpowder"
+  },
+  "Spell_arc_poison.png": {
+    "spell_name_en": "arc poison"
+  },
+  "Spell_area_damage.png": {
+    "spell_name_en": "area damage"
+  },
+  "Spell_arrow.png": {
+    "spell_name_en": "arrow"
+  },
+  "Spell_autoaim.png": {
+    "spell_name_en": "autoaim"
+  },
+  "Spell_automatic_rotation.png": {
+    "spell_name_en": "automatic rotation"
+  },
+  "Spell_avoiding_arc.png": {
+    "spell_name_en": "avoiding arc"
+  },
+  "Spell_ball_lightning.png": {
+    "spell_name_en": "ball lightning"
+  },
+  "Spell_berserk_field.png": {
+    "spell_name_en": "berserk field"
+  },
+  "Spell_big_magic_shield.png": {
+    "spell_name_en": "big magic shield"
+  },
+  "Spell_black_hole_big.png": {
+    "spell_name_en": "black hole big"
+  },
+  "Spell_black_hole_giga.png": {
+    "spell_name_en": "black hole giga"
+  },
+  "Spell_black_hole_timer.png": {
+    "spell_name_en": "black hole timer"
+  },
+  "Spell_black_hole.png": {
+    "spell_name_en": "black hole"
+  },
+  "Spell_blood_magic.png": {
+    "spell_name_en": "blood magic"
+  },
+  "Spell_blood_punch.png": {
+    "spell_name_en": "blood punch"
+  },
+  "Spell_blood_to_acid.png": {
+    "spell_name_en": "blood to acid"
+  },
+  "Spell_bloodlust.png": {
+    "spell_name_en": "bloodlust"
+  },
+  "Spell_bomb_cart.png": {
+    "spell_name_en": "bomb cart"
+  },
+  "Spell_bomb_holy_giga.png": {
+    "spell_name_en": "bomb holy giga"
+  },
+  "Spell_bomb_holy.png": {
+    "spell_name_en": "bomb holy"
+  },
+  "Spell_bomb.png": {
+    "spell_name_en": "bomb"
+  },
+  "Spell_bounce_explosion.png": {
+    "spell_name_en": "bounce explosion"
+  },
+  "Spell_bounce_hole.png": {
+    "spell_name_en": "bounce hole"
+  },
+  "Spell_bounce_larpa.png": {
+    "spell_name_en": "bounce larpa"
+  },
+  "Spell_bounce_laser_emitter.png": {
+    "spell_name_en": "bounce laser emitter"
+  },
+  "Spell_bounce_laser.png": {
+    "spell_name_en": "bounce laser"
+  },
+  "Spell_bounce_lightning.png": {
+    "spell_name_en": "bounce lightning"
+  },
+  "Spell_bounce_small_explosion.png": {
+    "spell_name_en": "bounce small explosion"
+  },
+  "Spell_bounce_spark.png": {
+    "spell_name_en": "bounce spark"
+  },
+  "Spell_bounce.png": {
+    "spell_name_en": "bounce"
+  },
+  "Spell_bouncy_orb_timer.png": {
+    "spell_name_en": "bouncy orb timer"
+  },
+  "Spell_bouncy_orb.png": {
+    "spell_name_en": "bouncy orb"
+  },
+  "Spell_bubbleshot_trigger.png": {
+    "spell_name_en": "bubbleshot trigger"
+  },
+  "Spell_bubbleshot.png": {
+    "spell_name_en": "bubbleshot"
+  },
+  "Spell_buckshot.png": {
+    "spell_name_en": "buckshot"
+  },
+  "Spell_bullet_timer.png": {
+    "spell_name_en": "bullet timer"
+  },
+  "Spell_bullet_trigger.png": {
+    "spell_name_en": "bullet trigger"
+  },
+  "Spell_bullet.png": {
+    "spell_name_en": "bullet"
+  },
+  "Spell_burn_trail.png": {
+    "spell_name_en": "burn trail"
+  },
+  "Spell_burning_critical.png": {
+    "spell_name_en": "burning critical"
+  },
+  "Spell_burst_2.png": {
+    "spell_name_en": "burst 2"
+  },
+  "Spell_burst_3.png": {
+    "spell_name_en": "burst 3"
+  },
+  "Spell_burst_4.png": {
+    "spell_name_en": "burst 4"
+  },
+  "Spell_burst_8.png": {
+    "spell_name_en": "burst 8"
+  },
+  "Spell_burst_x.png": {
+    "spell_name_en": "burst x"
+  },
+  "Spell_caster_cast.png": {
+    "spell_name_en": "caster cast"
+  },
+  "Spell_cessation.png": {
+    "spell_name_en": "cessation"
+  },
+  "Spell_chain_bolt.png": {
+    "spell_name_en": "chain bolt"
+  },
+  "Spell_chain_shot.png": {
+    "spell_name_en": "chain shot"
+  },
+  "Spell_chainsaw.png": {
+    "spell_name_en": "chainsaw"
+  },
+  "Spell_chaos_polymorph_field.png": {
+    "spell_name_en": "chaos polymorph field"
+  },
+  "Spell_chaotic_arc.png": {
+    "spell_name_en": "chaotic arc"
+  },
+  "Spell_charm_on_toxic.png": {
+    "spell_name_en": "charm on toxic"
+  },
+  "Spell_circle_acid.png": {
+    "spell_name_en": "circle acid"
+  },
+  "Spell_circle_fire.png": {
+    "spell_name_en": "circle fire"
+  },
+  "Spell_circle_oil.png": {
+    "spell_name_en": "circle oil"
+  },
+  "Spell_circle_shape.png": {
+    "spell_name_en": "circle shape"
+  },
+  "Spell_circle_water.png": {
+    "spell_name_en": "circle water"
+  },
+  "Spell_clipping_shot.png": {
+    "spell_name_en": "clipping shot"
+  },
+  "Spell_cloud_acid.png": {
+    "spell_name_en": "cloud acid"
+  },
+  "Spell_cloud_blood.png": {
+    "spell_name_en": "cloud blood"
+  },
+  "Spell_cloud_oil.png": {
+    "spell_name_en": "cloud oil"
+  },
+  "Spell_cloud_thunder.png": {
+    "spell_name_en": "cloud thunder"
+  },
+  "Spell_cloud_water.png": {
+    "spell_name_en": "cloud water"
+  },
+  "Spell_clusterbomb.png": {
+    "spell_name_en": "clusterbomb"
+  },
+  "Spell_colour_blue.png": {
+    "spell_name_en": "colour blue"
+  },
+  "Spell_colour_green.png": {
+    "spell_name_en": "colour green"
+  },
+  "Spell_colour_invis.png": {
+    "spell_name_en": "colour invis"
+  },
+  "Spell_colour_orange.png": {
+    "spell_name_en": "colour orange"
+  },
+  "Spell_colour_purple.png": {
+    "spell_name_en": "colour purple"
+  },
+  "Spell_colour_rainbow.png": {
+    "spell_name_en": "colour rainbow"
+  },
+  "Spell_colour_red.png": {
+    "spell_name_en": "colour red"
+  },
+  "Spell_colour_yellow.png": {
+    "spell_name_en": "colour yellow"
+  },
+  "Spell_critical_blood.png": {
+    "spell_name_en": "critical blood"
+  },
+  "Spell_critical_hit.png": {
+    "spell_name_en": "critical hit"
+  },
+  "Spell_critical_oil.png": {
+    "spell_name_en": "critical oil"
+  },
+  "Spell_critical_water.png": {
+    "spell_name_en": "critical water"
+  },
+  "Spell_crumbling_earth_projectile.png": {
+    "spell_name_en": "crumbling earth projectile"
+  },
+  "Spell_crumbling_earth.png": {
+    "spell_name_en": "crumbling earth"
+  },
+  "Spell_curse_wither_electricity.png": {
+    "spell_name_en": "curse wither electricity"
+  },
+  "Spell_curse_wither_explosion.png": {
+    "spell_name_en": "curse wither explosion"
+  },
+  "Spell_curse_wither_melee.png": {
+    "spell_name_en": "curse wither melee"
+  },
+  "Spell_curse_wither_projectile.png": {
+    "spell_name_en": "curse wither projectile"
+  },
+  "Spell_curse.png": {
+    "spell_name_en": "curse"
+  },
+  "Spell_cursed_orb.png": {
+    "spell_name_en": "cursed orb"
+  },
+  "Spell_damage_forever.png": {
+    "spell_name_en": "damage forever"
+  },
+  "Spell_damage_random.png": {
+    "spell_name_en": "damage random"
+  },
+  "Spell_damage.png": {
+    "spell_name_en": "damage"
+  },
+  "Spell_darkflame.png": {
+    "spell_name_en": "darkflame"
+  },
+  "Spell_death_cross_big.png": {
+    "spell_name_en": "death cross big"
+  },
+  "Spell_death_cross.png": {
+    "spell_name_en": "death cross"
+  },
+  "Spell_death_trigger.png": {
+    "spell_name_en": "death trigger"
+  },
+  "Spell_decelerating_shot.png": {
+    "spell_name_en": "decelerating shot"
+  },
+  "Spell_delayed_spell.png": {
+    "spell_name_en": "delayed spell"
+  },
+  "Spell_destruction.png": {
+    "spell_name_en": "destruction"
+  },
+  "Spell_digger.png": {
+    "spell_name_en": "digger"
+  },
+  "Spell_disc_bullet_big.png": {
+    "spell_name_en": "disc bullet big"
+  },
+  "Spell_disc_bullet.png": {
+    "spell_name_en": "disc bullet"
+  },
+  "Spell_divide_10.png": {
+    "spell_name_en": "divide 10"
+  },
+  "Spell_divide_2.png": {
+    "spell_name_en": "divide 2"
+  },
+  "Spell_divide_3.png": {
+    "spell_name_en": "divide 3"
+  },
+  "Spell_divide_4.png": {
+    "spell_name_en": "divide 4"
+  },
+  "Spell_draw_3_random.png": {
+    "spell_name_en": "draw 3 random"
+  },
+  "Spell_draw_random_x3.png": {
+    "spell_name_en": "draw random x3"
+  },
+  "Spell_draw_random.png": {
+    "spell_name_en": "draw random"
+  },
+  "Spell_duck_2.png": {
+    "spell_name_en": "duck 2"
+  },
+  "Spell_duplicate.png": {
+    "spell_name_en": "duplicate"
+  },
+  "Spell_dynamite.png": {
+    "spell_name_en": "dynamite"
+  },
+  "Spell_electric_charge.png": {
+    "spell_name_en": "electric charge"
+  },
+  "Spell_electrocution_field.png": {
+    "spell_name_en": "electrocution field"
+  },
+  "Spell_energy_shield_sector.png": {
+    "spell_name_en": "energy shield sector"
+  },
+  "Spell_energy_shield.png": {
+    "spell_name_en": "energy shield"
+  },
+  "Spell_essence_to_power.png": {
+    "spell_name_en": "essence to power"
+  },
+  "Spell_expanding_orb.png": {
+    "spell_name_en": "expanding orb"
+  },
+  "Spell_explode_on_alcohol_giga.png": {
+    "spell_name_en": "explode on alcohol giga"
+  },
+  "Spell_explode_on_alcohol.png": {
+    "spell_name_en": "explode on alcohol"
+  },
+  "Spell_explode_on_slime_giga.png": {
+    "spell_name_en": "explode on slime giga"
+  },
+  "Spell_explode_on_slime.png": {
+    "spell_name_en": "explode on slime"
+  },
+  "Spell_exploding_deer.png": {
+    "spell_name_en": "exploding deer"
+  },
+  "Spell_explosion_light.png": {
+    "spell_name_en": "explosion light"
+  },
+  "Spell_explosion_remove.png": {
+    "spell_name_en": "explosion remove"
+  },
+  "Spell_explosion_tiny.png": {
+    "spell_name_en": "explosion tiny"
+  },
+  "Spell_explosion.png": {
+    "spell_name_en": "explosion"
+  },
+  "Spell_explosive_projectile.png": {
+    "spell_name_en": "explosive projectile"
+  },
+  "Spell_fire_blast.png": {
+    "spell_name_en": "fire blast"
+  },
+  "Spell_fire_trail.png": {
+    "spell_name_en": "fire trail"
+  },
+  "Spell_fireball_ray_enemy.png": {
+    "spell_name_en": "fireball ray enemy"
+  },
+  "Spell_fireball_ray_line.png": {
+    "spell_name_en": "fireball ray line"
+  },
+  "Spell_fireball_ray.png": {
+    "spell_name_en": "fireball ray"
+  },
+  "Spell_fireball.png": {
+    "spell_name_en": "fireball"
+  },
+  "Spell_firebomb.png": {
+    "spell_name_en": "firebomb"
+  },
+  "Spell_fireworks.png": {
+    "spell_name_en": "fireworks"
+  },
+  "Spell_fish.png": {
+    "spell_name_en": "fish"
+  },
+  "Spell_fizzle.png": {
+    "spell_name_en": "fizzle"
+  },
+  "Spell_flamethrower.png": {
+    "spell_name_en": "flamethrower"
+  },
+  "Spell_floating_arc.png": {
+    "spell_name_en": "floating arc"
+  },
+  "Spell_fly_downwards.png": {
+    "spell_name_en": "fly downwards"
+  },
+  "Spell_fly_upwards.png": {
+    "spell_name_en": "fly upwards"
+  },
+  "Spell_freeze_field.png": {
+    "spell_name_en": "freeze field"
+  },
+  "Spell_freeze.png": {
+    "spell_name_en": "freeze"
+  },
+  "Spell_freezing_gaze.png": {
+    "spell_name_en": "freezing gaze"
+  },
+  "Spell_friend_fly.png": {
+    "spell_name_en": "friend fly"
+  },
+  "Spell_gamma.png": {
+    "spell_name_en": "gamma"
+  },
+  "Spell_glitter_bomb.png": {
+    "spell_name_en": "glitter bomb"
+  },
+  "Spell_glowing_bolt.png": {
+    "spell_name_en": "glowing bolt"
+  },
+  "Spell_glue_shot.png": {
+    "spell_name_en": "glue shot"
+  },
+  "Spell_golden_punch.png": {
+    "spell_name_en": "golden punch"
+  },
+  "Spell_gravity_anti.png": {
+    "spell_name_en": "gravity anti"
+  },
+  "Spell_gravity_field_enemy.png": {
+    "spell_name_en": "gravity field enemy"
+  },
+  "Spell_gravity.png": {
+    "spell_name_en": "gravity"
+  },
+  "Spell_grenade_anti.png": {
+    "spell_name_en": "grenade anti"
+  },
+  "Spell_grenade_large.png": {
+    "spell_name_en": "grenade large"
+  },
+  "Spell_grenade_tier_2.png": {
+    "spell_name_en": "grenade tier 2"
+  },
+  "Spell_grenade_tier_3.png": {
+    "spell_name_en": "grenade tier 3"
+  },
+  "Spell_grenade_trigger.png": {
+    "spell_name_en": "grenade trigger"
+  },
+  "Spell_grenade.png": {
+    "spell_name_en": "grenade"
+  },
+  "Spell_gunpowder_trail.png": {
+    "spell_name_en": "gunpowder trail"
+  },
+  "Spell_heal_bullet.png": {
+    "spell_name_en": "heal bullet"
+  },
+  "Spell_heavy_bullet_timer.png": {
+    "spell_name_en": "heavy bullet timer"
+  },
+  "Spell_heavy_bullet_trigger.png": {
+    "spell_name_en": "heavy bullet trigger"
+  },
+  "Spell_heavy_bullet.png": {
+    "spell_name_en": "heavy bullet"
+  },
+  "Spell_heavy_shot.png": {
+    "spell_name_en": "heavy shot"
+  },
+  "Spell_heavy_spread.png": {
+    "spell_name_en": "heavy spread"
+  },
+  "Spell_homing_accelerating.png": {
+    "spell_name_en": "homing accelerating"
+  },
+  "Spell_homing_area.png": {
+    "spell_name_en": "homing area"
+  },
+  "Spell_homing_cursor.png": {
+    "spell_name_en": "homing cursor"
+  },
+  "Spell_homing_shooter.png": {
+    "spell_name_en": "homing shooter"
+  },
+  "Spell_homing_short.png": {
+    "spell_name_en": "homing short"
+  },
+  "Spell_homing_wand.png": {
+    "spell_name_en": "homing wand"
+  },
+  "Spell_homing.png": {
+    "spell_name_en": "homing"
+  },
+  "Spell_hook.png": {
+    "spell_name_en": "hook"
+  },
+  "Spell_horizontal_arc.png": {
+    "spell_name_en": "horizontal arc"
+  },
+  "Spell_i_shape.png": {
+    "spell_name_en": "i shape"
+  },
+  "Spell_iceball.png": {
+    "spell_name_en": "iceball"
+  },
+  "Spell_infestation.png": {
+    "spell_name_en": "infestation"
+  },
+  "Spell_kantele_a.png": {
+    "spell_name_en": "kantele a"
+  },
+  "Spell_kantele_d.png": {
+    "spell_name_en": "kantele d"
+  },
+  "Spell_kantele_dis.png": {
+    "spell_name_en": "kantele dis"
+  },
+  "Spell_kantele_e.png": {
+    "spell_name_en": "kantele e"
+  },
+  "Spell_kantele_g.png": {
+    "spell_name_en": "kantele g"
+  },
+  "Spell_kantele_gsharp.png": {
+    "spell_name_en": "kantele gsharp"
+  },
+  "Spell_knockback.png": {
+    "spell_name_en": "knockback"
+  },
+  "Spell_lance.png": {
+    "spell_name_en": "lance"
+  },
+  "Spell_larpa_chaos_2.png": {
+    "spell_name_en": "larpa chaos 2"
+  },
+  "Spell_larpa_chaos.png": {
+    "spell_name_en": "larpa chaos"
+  },
+  "Spell_larpa_death.png": {
+    "spell_name_en": "larpa death"
+  },
+  "Spell_larpa_downwards.png": {
+    "spell_name_en": "larpa downwards"
+  },
+  "Spell_larpa_upwards.png": {
+    "spell_name_en": "larpa upwards"
+  },
+  "Spell_laser_emitter_cutter.png": {
+    "spell_name_en": "laser emitter cutter"
+  },
+  "Spell_laser_emitter_four.png": {
+    "spell_name_en": "laser emitter four"
+  },
+  "Spell_laser_emitter_wider.png": {
+    "spell_name_en": "laser emitter wider"
+  },
+  "Spell_laser_emitter.png": {
+    "spell_name_en": "laser emitter"
+  },
+  "Spell_laser.png": {
+    "spell_name_en": "laser"
+  },
+  "Spell_lava_to_blood.png": {
+    "spell_name_en": "lava to blood"
+  },
+  "Spell_levitation_field.png": {
+    "spell_name_en": "levitation field"
+  },
+  "Spell_lifetime_down.png": {
+    "spell_name_en": "lifetime down"
+  },
+  "Spell_lifetime.png": {
+    "spell_name_en": "lifetime"
+  },
+  "Spell_light_bullet_timer.png": {
+    "spell_name_en": "light bullet timer"
+  },
+  "Spell_light_bullet_trigger_2.png": {
+    "spell_name_en": "light bullet trigger 2"
+  },
+  "Spell_light_bullet_trigger.png": {
+    "spell_name_en": "light bullet trigger"
+  },
+  "Spell_light_bullet.png": {
+    "spell_name_en": "light bullet"
+  },
+  "Spell_light_shot.png": {
+    "spell_name_en": "light shot"
+  },
+  "Spell_light.png": {
+    "spell_name_en": "light"
+  },
+  "Spell_lightning_ray_enemy.png": {
+    "spell_name_en": "lightning ray enemy"
+  },
+  "Spell_lightning_ray.png": {
+    "spell_name_en": "lightning ray"
+  },
+  "Spell_lightning.png": {
+    "spell_name_en": "lightning"
+  },
+  "Spell_line_arc.png": {
+    "spell_name_en": "line arc"
+  },
+  "Spell_liquid_to_explosion.png": {
+    "spell_name_en": "liquid to explosion"
+  },
+  "Spell_long_distance_cast.png": {
+    "spell_name_en": "long distance cast"
+  },
+  "Spell_luminous_drill_timer.png": {
+    "spell_name_en": "luminous drill timer"
+  },
+  "Spell_luminous_drill.png": {
+    "spell_name_en": "luminous drill"
+  },
+  "Spell_machinegun_bullet.png": {
+    "spell_name_en": "machinegun bullet"
+  },
+  "Spell_magic_shield.png": {
+    "spell_name_en": "magic shield"
+  },
+  "Spell_mana.png": {
+    "spell_name_en": "mana"
+  },
+  "Spell_material_acid.png": {
+    "spell_name_en": "material acid"
+  },
+  "Spell_material_blood.png": {
+    "spell_name_en": "material blood"
+  },
+  "Spell_material_cement.png": {
+    "spell_name_en": "material cement"
+  },
+  "Spell_material_oil.png": {
+    "spell_name_en": "material oil"
+  },
+  "Spell_material_water.png": {
+    "spell_name_en": "material water"
+  },
+  "Spell_matter_eater.png": {
+    "spell_name_en": "matter eater"
+  },
+  "Spell_megalaser.png": {
+    "spell_name_en": "megalaser"
+  },
+  "Spell_meteor_rain.png": {
+    "spell_name_en": "meteor rain"
+  },
+  "Spell_meteor.png": {
+    "spell_name_en": "meteor"
+  },
+  "Spell_mine_death_trigger.png": {
+    "spell_name_en": "mine death trigger"
+  },
+  "Spell_mine.png": {
+    "spell_name_en": "mine"
+  },
+  "Spell_missile.png": {
+    "spell_name_en": "missile"
+  },
+  "Spell_mist_alcohol.png": {
+    "spell_name_en": "mist alcohol"
+  },
+  "Spell_mist_blood.png": {
+    "spell_name_en": "mist blood"
+  },
+  "Spell_mist_radioactive.png": {
+    "spell_name_en": "mist radioactive"
+  },
+  "Spell_mist_slime.png": {
+    "spell_name_en": "mist slime"
+  },
+  "Spell_mu.png": {
+    "spell_name_en": "mu"
+  },
+  "Spell_necromancy.png": {
+    "spell_name_en": "necromancy"
+  },
+  "Spell_nolla.png": {
+    "spell_name_en": "nolla"
+  },
+  "Spell_nuke_giga.png": {
+    "spell_name_en": "nuke giga"
+  },
+  "Spell_nuke.png": {
+    "spell_name_en": "nuke"
+  },
+  "Spell_ocarina_a.png": {
+    "spell_name_en": "ocarina a"
+  },
+  "Spell_ocarina_a2.png": {
+    "spell_name_en": "ocarina a2"
+  },
+  "Spell_ocarina_b.png": {
+    "spell_name_en": "ocarina b"
+  },
+  "Spell_ocarina_c.png": {
+    "spell_name_en": "ocarina c"
+  },
+  "Spell_ocarina_d.png": {
+    "spell_name_en": "ocarina d"
+  },
+  "Spell_ocarina_e.png": {
+    "spell_name_en": "ocarina e"
+  },
+  "Spell_ocarina_f.png": {
+    "spell_name_en": "ocarina f"
+  },
+  "Spell_ocarina_gsharp.png": {
+    "spell_name_en": "ocarina gsharp"
+  },
+  "Spell_oil_trail.png": {
+    "spell_name_en": "oil trail"
+  },
+  "Spell_omega_disc_bullet.png": {
+    "spell_name_en": "omega disc bullet"
+  },
+  "Spell_omega.png": {
+    "spell_name_en": "omega"
+  },
+  "Spell_orbit_discs.png": {
+    "spell_name_en": "orbit discs"
+  },
+  "Spell_orbit_fireballs.png": {
+    "spell_name_en": "orbit fireballs"
+  },
+  "Spell_orbit_larpa.png": {
+    "spell_name_en": "orbit larpa"
+  },
+  "Spell_orbit_lasers.png": {
+    "spell_name_en": "orbit lasers"
+  },
+  "Spell_orbit_nukes.png": {
+    "spell_name_en": "orbit nukes"
+  },
+  "Spell_orbit_shot.png": {
+    "spell_name_en": "orbit shot"
+  },
+  "Spell_pebble.png": {
+    "spell_name_en": "pebble"
+  },
+  "Spell_pentagram_shape.png": {
+    "spell_name_en": "pentagram shape"
+  },
+  "Spell_petrify.png": {
+    "spell_name_en": "petrify"
+  },
+  "Spell_phasing_arc.png": {
+    "spell_name_en": "phasing arc"
+  },
+  "Spell_phi.png": {
+    "spell_name_en": "phi"
+  },
+  "Spell_piercing_shot.png": {
+    "spell_name_en": "piercing shot"
+  },
+  "Spell_pingpong_path.png": {
+    "spell_name_en": "pingpong path"
+  },
+  "Spell_pipe_bomb_death_trigger.png": {
+    "spell_name_en": "pipe bomb death trigger"
+  },
+  "Spell_pipe_bomb_detonator.png": {
+    "spell_name_en": "pipe bomb detonator"
+  },
+  "Spell_pipe_bomb.png": {
+    "spell_name_en": "pipe bomb"
+  },
+  "Spell_poison_blast.png": {
+    "spell_name_en": "poison blast"
+  },
+  "Spell_poison_trail.png": {
+    "spell_name_en": "poison trail"
+  },
+  "Spell_pollen.png": {
+    "spell_name_en": "pollen"
+  },
+  "Spell_polymorph_field.png": {
+    "spell_name_en": "polymorph field"
+  },
+  "Spell_powerdigger.png": {
+    "spell_name_en": "powerdigger"
+  },
+  "Spell_projectile_energy_shield.png": {
+    "spell_name_en": "projectile energy shield"
+  },
+  "Spell_projectile_gravity_field.png": {
+    "spell_name_en": "projectile gravity field"
+  },
+  "Spell_projectile_thunder_field.png": {
+    "spell_name_en": "projectile thunder field"
+  },
+  "Spell_projectile_transmutation_field.png": {
+    "spell_name_en": "projectile transmutation field"
+  },
+  "Spell_propane_tank.png": {
+    "spell_name_en": "propane tank"
+  },
+  "Spell_purple_explosion_field.png": {
+    "spell_name_en": "purple explosion field"
+  },
+  "Spell_quantum_split.png": {
+    "spell_name_en": "quantum split"
+  },
+  "Spell_rainbow_trail.png": {
+    "spell_name_en": "rainbow trail"
+  },
+  "Spell_random_explosion.png": {
+    "spell_name_en": "random explosion"
+  },
+  "Spell_random_modifier.png": {
+    "spell_name_en": "random modifier"
+  },
+  "Spell_random_projectile.png": {
+    "spell_name_en": "random projectile"
+  },
+  "Spell_random_spell.png": {
+    "spell_name_en": "random spell"
+  },
+  "Spell_random_static_projectile.png": {
+    "spell_name_en": "random static projectile"
+  },
+  "Spell_recharge.png": {
+    "spell_name_en": "recharge"
+  },
+  "Spell_recoil_damper.png": {
+    "spell_name_en": "recoil damper"
+  },
+  "Spell_recoil.png": {
+    "spell_name_en": "recoil"
+  },
+  "Spell_regeneration_field.png": {
+    "spell_name_en": "regeneration field"
+  },
+  "Spell_remove_bounce.png": {
+    "spell_name_en": "remove bounce"
+  },
+  "Spell_reset.png": {
+    "spell_name_en": "reset"
+  },
+  "Spell_rocket_downwards.png": {
+    "spell_name_en": "rocket downwards"
+  },
+  "Spell_rocket_octagon.png": {
+    "spell_name_en": "rocket octagon"
+  },
+  "Spell_rocket_tier_2.png": {
+    "spell_name_en": "rocket tier 2"
+  },
+  "Spell_rocket_tier_3.png": {
+    "spell_name_en": "rocket tier 3"
+  },
+  "Spell_rocket.png": {
+    "spell_name_en": "rocket"
+  },
+  "Spell_rubber_ball.png": {
+    "spell_name_en": "rubber ball"
+  },
+  "Spell_scatter_2.png": {
+    "spell_name_en": "scatter 2"
+  },
+  "Spell_scatter_3.png": {
+    "spell_name_en": "scatter 3"
+  },
+  "Spell_scatter_4.png": {
+    "spell_name_en": "scatter 4"
+  },
+  "Spell_sea_acid_gas.png": {
+    "spell_name_en": "sea acid gas"
+  },
+  "Spell_sea_acid.png": {
+    "spell_name_en": "sea acid"
+  },
+  "Spell_sea_alcohol.png": {
+    "spell_name_en": "sea alcohol"
+  },
+  "Spell_sea_lava.png": {
+    "spell_name_en": "sea lava"
+  },
+  "Spell_sea_mimic.png": {
+    "spell_name_en": "sea mimic"
+  },
+  "Spell_sea_oil.png": {
+    "spell_name_en": "sea oil"
+  },
+  "Spell_sea_swamp.png": {
+    "spell_name_en": "sea swamp"
+  },
+  "Spell_sea_water.png": {
+    "spell_name_en": "sea water"
+  },
+  "Spell_shield_field.png": {
+    "spell_name_en": "shield field"
+  },
+  "Spell_sigma.png": {
+    "spell_name_en": "sigma"
+  },
+  "Spell_sinewave.png": {
+    "spell_name_en": "sinewave"
+  },
+  "Spell_slimeball.png": {
+    "spell_name_en": "slimeball"
+  },
+  "Spell_slow_bullet_timer.png": {
+    "spell_name_en": "slow bullet timer"
+  },
+  "Spell_slow_bullet_trigger.png": {
+    "spell_name_en": "slow bullet trigger"
+  },
+  "Spell_slow_bullet.png": {
+    "spell_name_en": "slow bullet"
+  },
+  "Spell_slow_but_steady.png": {
+    "spell_name_en": "slow but steady"
+  },
+  "Spell_soil.png": {
+    "spell_name_en": "soil"
+  },
+  "Spell_speed.png": {
+    "spell_name_en": "speed"
+  },
+  "Spell_spells_to_power.png": {
+    "spell_name_en": "spells to power"
+  },
+  "Spell_spiral_shot.png": {
+    "spell_name_en": "spiral shot"
+  },
+  "Spell_spiraling_shot.png": {
+    "spell_name_en": "spiraling shot"
+  },
+  "Spell_spitter_green_timer.png": {
+    "spell_name_en": "spitter green timer"
+  },
+  "Spell_spitter_green.png": {
+    "spell_name_en": "spitter green"
+  },
+  "Spell_spitter_purple_timer.png": {
+    "spell_name_en": "spitter purple timer"
+  },
+  "Spell_spitter_purple.png": {
+    "spell_name_en": "spitter purple"
+  },
+  "Spell_spitter_timer.png": {
+    "spell_name_en": "spitter timer"
+  },
+  "Spell_spitter.png": {
+    "spell_name_en": "spitter"
+  },
+  "Spell_spore_pod.png": {
+    "spell_name_en": "spore pod"
+  },
+  "Spell_spread_reduce.png": {
+    "spell_name_en": "spread reduce"
+  },
+  "Spell_static_to_sand.png": {
+    "spell_name_en": "static to sand"
+  },
+  "Spell_summon_egg.png": {
+    "spell_name_en": "summon egg"
+  },
+  "Spell_summon_hollow_egg.png": {
+    "spell_name_en": "summon hollow egg"
+  },
+  "Spell_summon_portal.png": {
+    "spell_name_en": "summon portal"
+  },
+  "Spell_summon_rock.png": {
+    "spell_name_en": "summon rock"
+  },
+  "Spell_summon_wandghost.png": {
+    "spell_name_en": "summon wandghost"
+  },
+  "Spell_super_teleport_cast.png": {
+    "spell_name_en": "super teleport cast"
+  },
+  "Spell_swarm_firebug.png": {
+    "spell_name_en": "swarm firebug"
+  },
+  "Spell_swarm_fly.png": {
+    "spell_name_en": "swarm fly"
+  },
+  "Spell_swarm_wasp.png": {
+    "spell_name_en": "swarm wasp"
+  },
+  "Spell_t_shape.png": {
+    "spell_name_en": "t shape"
+  },
+  "Spell_tau.png": {
+    "spell_name_en": "tau"
+  },
+  "Spell_teleport_projectile_closer.png": {
+    "spell_name_en": "teleport projectile closer"
+  },
+  "Spell_teleport_projectile_short.png": {
+    "spell_name_en": "teleport projectile short"
+  },
+  "Spell_teleport_projectile_static.png": {
+    "spell_name_en": "teleport projectile static"
+  },
+  "Spell_teleport_projectile.png": {
+    "spell_name_en": "teleport projectile"
+  },
+  "Spell_teleportation_field.png": {
+    "spell_name_en": "teleportation field"
+  },
+  "Spell_temporary_platform.png": {
+    "spell_name_en": "temporary platform"
+  },
+  "Spell_temporary_wall.png": {
+    "spell_name_en": "temporary wall"
+  },
+  "Spell_tentacle_portal.png": {
+    "spell_name_en": "tentacle portal"
+  },
+  "Spell_tentacle_ray_enemy.png": {
+    "spell_name_en": "tentacle ray enemy"
+  },
+  "Spell_tentacle_ray.png": {
+    "spell_name_en": "tentacle ray"
+  },
+  "Spell_tentacle_timer.png": {
+    "spell_name_en": "tentacle timer"
+  },
+  "Spell_tentacle.png": {
+    "spell_name_en": "tentacle"
+  },
+  "Spell_thunder_blast.png": {
+    "spell_name_en": "thunder blast"
+  },
+  "Spell_thunderball.png": {
+    "spell_name_en": "thunderball"
+  },
+  "Spell_timer.png": {
+    "spell_name_en": "timer"
+  },
+  "Spell_tiny_ghost.png": {
+    "spell_name_en": "tiny ghost"
+  },
+  "Spell_tntbox_big.png": {
+    "spell_name_en": "tntbox big"
+  },
+  "Spell_tntbox.png": {
+    "spell_name_en": "tntbox"
+  },
+  "Spell_torch_electric.png": {
+    "spell_name_en": "torch electric"
+  },
+  "Spell_torch.png": {
+    "spell_name_en": "torch"
+  },
+  "Spell_touch_alcohol.png": {
+    "spell_name_en": "touch alcohol"
+  },
+  "Spell_touch_blood.png": {
+    "spell_name_en": "touch blood"
+  },
+  "Spell_touch_gold.png": {
+    "spell_name_en": "touch gold"
+  },
+  "Spell_touch_grass.png": {
+    "spell_name_en": "touch grass"
+  },
+  "Spell_touch_oil.png": {
+    "spell_name_en": "touch oil"
+  },
+  "Spell_touch_piss.png": {
+    "spell_name_en": "touch piss"
+  },
+  "Spell_touch_smoke.png": {
+    "spell_name_en": "touch smoke"
+  },
+  "Spell_touch_water.png": {
+    "spell_name_en": "touch water"
+  },
+  "Spell_toxic_to_acid.png": {
+    "spell_name_en": "toxic to acid"
+  },
+  "Spell_transmutation.png": {
+    "spell_name_en": "transmutation"
+  },
+  "Spell_trigger.png": {
+    "spell_name_en": "trigger"
+  },
+  "Spell_true_orbit.png": {
+    "spell_name_en": "true orbit"
+  },
+  "Spell_unstable_gunpowder.png": {
+    "spell_name_en": "unstable gunpowder"
+  },
+  "Spell_vacuum_entities.png": {
+    "spell_name_en": "vacuum entities"
+  },
+  "Spell_vacuum_liquid.png": {
+    "spell_name_en": "vacuum liquid"
+  },
+  "Spell_vacuum_powder.png": {
+    "spell_name_en": "vacuum powder"
+  },
+  "Spell_w_shape.png": {
+    "spell_name_en": "w shape"
+  },
+  "Spell_wall_horizontal.png": {
+    "spell_name_en": "wall horizontal"
+  },
+  "Spell_wall_square.png": {
+    "spell_name_en": "wall square"
+  },
+  "Spell_wall_vertical.png": {
+    "spell_name_en": "wall vertical"
+  },
+  "Spell_water_to_poison.png": {
+    "spell_name_en": "water to poison"
+  },
+  "Spell_water_trail.png": {
+    "spell_name_en": "water trail"
+  },
+  "Spell_white_hole_big.png": {
+    "spell_name_en": "white hole big"
+  },
+  "Spell_white_hole_giga.png": {
+    "spell_name_en": "white hole giga"
+  },
+  "Spell_white_hole.png": {
+    "spell_name_en": "white hole"
+  },
+  "Spell_worm_rain.png": {
+    "spell_name_en": "worm rain"
+  },
+  "Spell_worm.png": {
+    "spell_name_en": "worm"
+  },
+  "Spell_x_ray.png": {
+    "spell_name_en": "x ray"
+  },
+  "Spell_y_shape.png": {
+    "spell_name_en": "y shape"
+  },
+  "Spell_zero_damage.png": {
+    "spell_name_en": "zero damage"
+  },
+  "Spell_zeta.png": {
+    "spell_name_en": "zeta"
+  },
+  "T_shot.png": {
+    "spell_name_en": "T shot"
+  },
+  "Unstable_crystal_icon.png": {
+    "spell_name_en": "Unstable crystal icon"
+  },
+  "W_shot.png": {
+    "spell_name_en": "W shot"
+  },
+  "Wall_horizontal.png": {
+    "spell_name_en": "Wall horizontal"
+  },
+  "Wall_vertical.png": {
+    "spell_name_en": "Wall vertical"
+  },
+  "Y_shot.png": {
+    "spell_name_en": "Y shot"
+  }
+}

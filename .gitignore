@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.env
+.venv/
+venv/
+
+# Model files
+models/
+*.pth
+
+# Data and generated assets
+data/raw_icons/
+
+# Test/temporary images
+testpic/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local scripts
+自动推送脚本auto_push.bat

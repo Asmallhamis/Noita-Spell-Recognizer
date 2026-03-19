@@ -1,0 +1,7 @@
+torch>=2.0.0
+torchvision>=0.15.0
+onnxruntime>=1.16.0
+gradio>=4.0.0
+Pillow>=10.0.0
+requests>=2.31.0
+beautifulsoup4>=4.12.0
