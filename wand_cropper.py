@@ -54,6 +54,22 @@ def _smooth_1d(values: np.ndarray, window: int) -> np.ndarray:
     return np.convolve(values, kernel, mode="same")
 
 
+def _weighted_center_1d(energy: np.ndarray, center: float, radius: int) -> int:
+    if radius <= 0:
+        return int(round(center))
+    left = max(0, int(center - radius))
+    right = min(len(energy), int(center + radius) + 1)
+    if right <= left:
+        return int(round(center))
+    window = energy[left:right]
+    total = float(window.sum())
+    if total <= 1e-6:
+        return int(round(center))
+    indices = np.arange(left, right, dtype=np.float32)
+    weighted = float((window * indices).sum() / total)
+    return int(round(weighted))
+
+
 def _find_segments(mask: np.ndarray, min_len: int) -> List[Tuple[int, int]]:
     segments: List[Tuple[int, int]] = []
     start = None
@@ -167,6 +183,8 @@ def _build_uniform_grid(
     layout_mode: str = "auto",
     expected_rows: int = 0,
     crop_scale: float = 1.1,
+    x_energy: np.ndarray | None = None,
+    y_energy: np.ndarray | None = None,
 ) -> tuple[List[CropBox], int]:
     if not row_bounds:
         row_bounds = [(0, height)]
@@ -197,18 +215,23 @@ def _build_uniform_grid(
 
         slot_w = grid_w / 10.0
         ideal_col_centers = [grid_left + (i + 0.5) * slot_w for i in range(10)]
-        
-        # 混合对齐：寻找距离理想格子中点最近的“真实”能量中心，如果在有效范围内则吸附过去
+
+        # 混合对齐：先吸附到检测的中心，再用能量重心做局部微调，避免偏到图标一侧
         col_centers = []
         for ic in ideal_col_centers:
+            base_center = ic
             if detected_col_centers:
                 closest = min(detected_col_centers, key=lambda dc: abs(dc - ic))
-                if abs(closest - ic) < slot_w * 0.35: # 35% 容差内吸附
-                    col_centers.append(int(closest))
-                else:
-                    col_centers.append(int(ic))
+                if abs(closest - ic) < slot_w * 0.35:  # 35% 容差内吸附
+                    base_center = closest
+            if x_energy is not None:
+                refined = _weighted_center_1d(x_energy, base_center, radius=int(slot_w * 0.45))
+                max_shift = slot_w * 0.25
+                if abs(refined - base_center) > max_shift:
+                    refined = int(round(base_center + np.sign(refined - base_center) * max_shift))
+                col_centers.append(int(refined))
             else:
-                col_centers.append(int(ic))
+                col_centers.append(int(round(base_center)))
         
         if expected_rows <= 0:
             expected_rows = max(1, int(round(height / slot_w)))
@@ -218,14 +241,19 @@ def _build_uniform_grid(
         
         row_centers = []
         for ir in ideal_row_centers:
+            base_center = ir
             if detected_row_centers:
                 closest = min(detected_row_centers, key=lambda dr: abs(dr - ir))
                 if abs(closest - ir) < slot_h * 0.35:
-                    row_centers.append(int(closest))
-                else:
-                    row_centers.append(int(ir))
+                    base_center = closest
+            if y_energy is not None:
+                refined = _weighted_center_1d(y_energy, base_center, radius=int(slot_h * 0.45))
+                max_shift = slot_h * 0.25
+                if abs(refined - base_center) > max_shift:
+                    refined = int(round(base_center + np.sign(refined - base_center) * max_shift))
+                row_centers.append(int(refined))
             else:
-                row_centers.append(int(ir))
+                row_centers.append(int(round(base_center)))
 
         median_h = int(slot_h)
         median_w = int(slot_w)
@@ -238,17 +266,30 @@ def _build_uniform_grid(
         median_h = int(np.median(row_heights)) if row_heights else 16
 
     slot_size = max(8, int(round((median_h + median_w) / 2)))
-    expanded_size = int(round(slot_size * crop_scale))
+    use_rect_crop = layout_mode == "10_per_row"
+    if use_rect_crop:
+        expanded_w = int(round(median_w * crop_scale))
+        expanded_h = int(round(median_h * crop_scale))
+        expanded_size = max(expanded_w, expanded_h)
+        half_w = max(4, expanded_w // 2)
+        half_h = max(4, expanded_h // 2)
+    else:
+        expanded_size = int(round(slot_size * crop_scale))
+        half = max(4, expanded_size // 2)
 
     crop_boxes: List[CropBox] = []
-    half = max(4, expanded_size // 2)
-
     for cy in row_centers:
         for cx in col_centers:
-            left = max(0, cx - half)
-            right = min(width, cx + half)
-            top = max(0, cy - half)
-            bottom = min(height, cy + half)
+            if use_rect_crop:
+                left = max(0, cx - half_w)
+                right = min(width, cx + half_w)
+                top = max(0, cy - half_h)
+                bottom = min(height, cy + half_h)
+            else:
+                left = max(0, cx - half)
+                right = min(width, cx + half)
+                top = max(0, cy - half)
+                bottom = min(height, cy + half)
             crop_boxes.append(CropBox(left, top, right, bottom))
 
     return crop_boxes, expanded_size
@@ -265,7 +306,17 @@ def extract_spell_icons_with_debug(image: Image.Image, layout_mode: str = "auto"
     column_bounds, x_threshold = _segment_axis(x_energy, width, min_fraction=0.02)
     column_bounds = _fill_missing_columns(column_bounds, width)
 
-    crop_boxes, slot_size = _build_uniform_grid(row_bounds, column_bounds, width, height, layout_mode=layout_mode, expected_rows=expected_rows, crop_scale=crop_scale)
+    crop_boxes, slot_size = _build_uniform_grid(
+        row_bounds,
+        column_bounds,
+        width,
+        height,
+        layout_mode=layout_mode,
+        expected_rows=expected_rows,
+        crop_scale=crop_scale,
+        x_energy=x_energy,
+        y_energy=y_energy,
+    )
 
     if not crop_boxes:
         debug = CropDebugInfo(
