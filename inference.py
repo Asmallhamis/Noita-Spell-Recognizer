@@ -68,8 +68,15 @@ class SpellClassifier:
 
         print(f"Classes: {len(self.class_names)}")
 
-    def preprocess(self, image: Image.Image) -> np.ndarray:
+    def preprocess(self, image: Image.Image, center_crop_ratio: float = 1.0) -> np.ndarray:
         """Preprocess a PIL image for inference."""
+        if center_crop_ratio < 1.0:
+            w, h = image.size
+            cw, ch = int(w * center_crop_ratio), int(h * center_crop_ratio)
+            left = (w - cw) // 2
+            top = (h - ch) // 2
+            image = image.crop((left, top, left + cw, top + ch))
+
         if image.mode == "RGBA":
             bg = Image.new("RGB", image.size, (30, 30, 30))
             bg.paste(image, mask=image.split()[3])
@@ -83,12 +90,12 @@ class SpellClassifier:
         arr = arr.transpose(2, 0, 1)
         return arr[np.newaxis, ...]
 
-    def classify(self, image: Image.Image | str | Path, top_k: int = 5) -> list[tuple[str, float]]:
+    def classify(self, image: Image.Image | str | Path, top_k: int = 5, center_crop_ratio: float = 1.0) -> list[tuple[str, float]]:
         """Classify one image."""
         if isinstance(image, (str, Path)):
             image = Image.open(image)
 
-        input_tensor = self.preprocess(image)
+        input_tensor = self.preprocess(image, center_crop_ratio=center_crop_ratio)
 
         if self.use_onnx:
             logits = self.session.run(None, {self.input_name: input_tensor})[0]
@@ -104,9 +111,9 @@ class SpellClassifier:
         top_indices = probs.argsort()[::-1][:top_k]
         return [(self.class_names[i], float(probs[i])) for i in top_indices]
 
-    def classify_batch(self, images: list[Image.Image], top_k: int = 5) -> list[list[tuple[str, float]]]:
+    def classify_batch(self, images: list[Image.Image], top_k: int = 5, center_crop_ratio: float = 1.0) -> list[list[tuple[str, float]]]:
         """Classify multiple images."""
-        inputs = np.concatenate([self.preprocess(img) for img in images], axis=0)
+        inputs = np.concatenate([self.preprocess(img, center_crop_ratio=center_crop_ratio) for img in images], axis=0)
 
         if self.use_onnx:
             logits = self.session.run(None, {self.input_name: inputs})[0]

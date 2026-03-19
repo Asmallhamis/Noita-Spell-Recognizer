@@ -164,22 +164,81 @@ def _build_uniform_grid(
     column_bounds: List[Tuple[int, int]],
     width: int,
     height: int,
+    layout_mode: str = "auto",
+    expected_rows: int = 0,
+    crop_scale: float = 1.1,
 ) -> tuple[List[CropBox], int]:
     if not row_bounds:
         row_bounds = [(0, height)]
     if not column_bounds:
         column_bounds = [(0, width)]
 
-    row_centers = [int((t + b) / 2) for t, b in row_bounds]
-    col_centers = [int((l + r) / 2) for l, r in column_bounds]
-    col_centers = _normalize_centers(col_centers, width)
+    if expected_rows > 0:
+        slot_h = height / float(expected_rows)
+        row_centers = [int((i + 0.5) * slot_h) for i in range(expected_rows)]
+        median_h = int(slot_h)
+    else:
+        row_centers = [int((t + b) / 2) for t, b in row_bounds]
+        row_heights = [b - t for t, b in row_bounds]
+        median_h = int(np.median(row_heights)) if row_heights else 16
 
-    row_heights = [b - t for t, b in row_bounds]
-    col_widths = [r - l for l, r in column_bounds]
-    median_h = int(np.median(row_heights)) if row_heights else 16
-    median_w = int(np.median(col_widths)) if col_widths else 16
+    detected_row_centers = [int((t + b) / 2) for t, b in row_bounds]
+    detected_col_centers = [int((l + r) / 2) for l, r in column_bounds]
+
+    if layout_mode == "10_per_row":
+        # 如果能检测到列，优先用列的跨度，避免截图边缘留白干扰
+        if column_bounds:
+            grid_left = column_bounds[0][0]
+            grid_right = column_bounds[-1][1]
+            grid_w = grid_right - grid_left
+        else:
+            grid_left = 0
+            grid_w = width
+
+        slot_w = grid_w / 10.0
+        ideal_col_centers = [grid_left + (i + 0.5) * slot_w for i in range(10)]
+        
+        # 混合对齐：寻找距离理想格子中点最近的“真实”能量中心，如果在有效范围内则吸附过去
+        col_centers = []
+        for ic in ideal_col_centers:
+            if detected_col_centers:
+                closest = min(detected_col_centers, key=lambda dc: abs(dc - ic))
+                if abs(closest - ic) < slot_w * 0.35: # 35% 容差内吸附
+                    col_centers.append(int(closest))
+                else:
+                    col_centers.append(int(ic))
+            else:
+                col_centers.append(int(ic))
+        
+        if expected_rows <= 0:
+            expected_rows = max(1, int(round(height / slot_w)))
+            
+        slot_h = height / float(expected_rows)
+        ideal_row_centers = [(i + 0.5) * slot_h for i in range(expected_rows)]
+        
+        row_centers = []
+        for ir in ideal_row_centers:
+            if detected_row_centers:
+                closest = min(detected_row_centers, key=lambda dr: abs(dr - ir))
+                if abs(closest - ir) < slot_h * 0.35:
+                    row_centers.append(int(closest))
+                else:
+                    row_centers.append(int(ir))
+            else:
+                row_centers.append(int(ir))
+
+        median_h = int(slot_h)
+        median_w = int(slot_w)
+    else:
+        row_centers = _normalize_centers(detected_row_centers, height)
+        col_centers = _normalize_centers(detected_col_centers, width)
+        col_widths = [r - l for l, r in column_bounds]
+        median_w = int(np.median(col_widths)) if col_widths else 16
+        row_heights = [b - t for t, b in row_bounds]
+        median_h = int(np.median(row_heights)) if row_heights else 16
+
     slot_size = max(8, int(round((median_h + median_w) / 2)))
-    expanded_size = int(round(slot_size * 1.2))
+    expanded_size = int(round(slot_size * crop_scale))
 
     crop_boxes: List[CropBox] = []
     half = max(4, expanded_size // 2)
@@ -195,7 +254,7 @@ def _build_uniform_grid(
     return crop_boxes, expanded_size
 
 
-def extract_spell_icons_with_debug(image: Image.Image) -> tuple[list[Image.Image], CropDebugInfo]:
+def extract_spell_icons_with_debug(image: Image.Image, layout_mode: str = "auto", expected_rows: int = 0, crop_scale: float = 1.1) -> tuple[list[Image.Image], CropDebugInfo]:
     global LAST_DEBUG_INFO
 
     rgb = _to_rgb_array(image)
@@ -206,7 +265,7 @@ def extract_spell_icons_with_debug(image: Image.Image) -> tuple[list[Image.Image
     column_bounds, x_threshold = _segment_axis(x_energy, width, min_fraction=0.02)
     column_bounds = _fill_missing_columns(column_bounds, width)
 
-    crop_boxes, slot_size = _build_uniform_grid(row_bounds, column_bounds, width, height)
+    crop_boxes, slot_size = _build_uniform_grid(row_bounds, column_bounds, width, height, layout_mode=layout_mode, expected_rows=expected_rows, crop_scale=crop_scale)
 
     if not crop_boxes:
         debug = CropDebugInfo(
@@ -237,8 +296,8 @@ def extract_spell_icons_with_debug(image: Image.Image) -> tuple[list[Image.Image
     return crops, debug
 
 
-def extract_spell_icons(image: Image.Image) -> list[Image.Image]:
-    crops, _ = extract_spell_icons_with_debug(image)
+def extract_spell_icons(image: Image.Image, layout_mode: str = "auto", expected_rows: int = 0, crop_scale: float = 1.1) -> list[Image.Image]:
+    crops, _ = extract_spell_icons_with_debug(image, layout_mode=layout_mode, expected_rows=expected_rows, crop_scale=crop_scale)
     return crops
 
 

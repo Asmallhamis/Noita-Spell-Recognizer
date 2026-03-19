@@ -1,0 +1,46 @@
+# 法术 ID 自动匹配报告
+
+- 总类别数: 425
+- 自动匹配数: 387
+- 未匹配数: 38
+- 自动匹配率: 91.06%
+
+## 未匹配的类别（需手动修正）
+- Intense concentrated light icon
+- Req Endpoint
+- Req Enemies
+- Req Everyother
+- Req If
+- Req Lowhealth
+- Req Otherwise
+- Req Projectile
+- Unstable crystal icon
+- automatic rotation
+- black hole timer
+- blood punch
+- burning critical
+- charm on toxic
+- clusterbomb
+- critical blood
+- critical oil
+- critical water
+- death trigger
+- duck 2
+- essence to power
+- explode on alcohol
+- explode on alcohol giga
+- explode on slime
+- explode on slime giga
+- fireworks
+- golden punch
+- machinegun bullet
+- projectile energy shield
+- soil
+- spitter green
+- spitter green timer
+- spitter purple
+- spitter purple timer
+- teleport projectile closer
+- timer
+- trigger
+- worm
